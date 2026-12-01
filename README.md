@@ -1,4 +1,5 @@
-# Red Hat RHEA Errata Advisory Script
+# rhea-advisory-check
+
 
 ## Overview
 
